@@ -1,0 +1,11 @@
+review,sentiment
+"This book is absolutely amazing, I loved every page!",Positive
+"Terrible waste of money, very disappointed.",Negative
+"It was okay, nothing special.",Negative
+"Best book I have ever read, highly recommend!",Positive
+"Boring and too long, could not finish it.",Negative
+"Wonderful story, made me cry happy tears!",Positive
+"Not great, not terrible. Just average.",Negative
+"Fantastic writing, incredible characters!",Positive
+"I regret buying this, complete rubbish.",Negative
+"A masterpiece, everyone should read this!",Positive
